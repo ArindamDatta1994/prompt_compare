@@ -1,0 +1,50 @@
+prompt_type,prompt,response,time_sec
+zero_shot_prompt,What is 12 * 15?,12 × 15 = 180.,0.5699
+few_shot_prompt,"
+Q: What is 2+2?
+A: 4
+
+Q: What is 3+5?
+A: 8
+
+Now answer:
+Q: What is 12 * 15?
+A:
+",A: 180,0.2305
+cot_prompt,"
+Solve step by step:
+
+Question: What is 12 * 15?
+
+Let's think step by step:
+","**Step 1: Understand the problem**  
+We need to multiply 12 by 15.
+
+**Step 2: Break the multiplication into simpler parts**  
+One convenient way is to split 15 into 10 + 5:
+
+\[
+12 \times 15 = 12 \times (10 + 5)
+\]
+
+**Step 3: Apply the distributive property**  
+
+\[
+12 \times (10 + 5) = (12 \times 10) + (12 \times 5)
+\]
+
+**Step 4: Compute each part**
+
+- \(12 \times 10 = 120\)  
+- \(12 \times 5 = 60\)
+
+**Step 5: Add the results**
+
+\[
+120 + 60 = 180
+\]
+
+**Answer:**  
+\[
+12 \times 15 = 180
+\]",0.4127
